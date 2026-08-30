@@ -9,7 +9,7 @@
 
 ## 🏥 About Me
 
-I'm a **Biomedical Engineering Technician** and full-stack developer passionate about bridging healthcare technology and software solutions. With expertise from the **Technical University of Mombasa**,currently at Kimbimbi Subcounty Hospital. I specialize in medical equipment support, maintenance, and creating digital platforms that improve healthcare delivery across Kenya.
+I'm a **Biomedical Engineering Technologist** and full-stack developer passionate about bridging healthcare technology and software solutions. With expertise from the **Technical University of Mombasa**,currently at Kimbimbi Subcounty Hospital. I specialize in medical equipment support, maintenance, and creating digital platforms that improve healthcare delivery across Kenya.
 
 ### Professional Focus
 - 🔧 **Medical Equipment Maintenance & Repair** (Preventive & Corrective)
@@ -142,7 +142,7 @@ I'm always open to collaboration, partnerships, and discussing innovative health
 
 ## 🎓 Background
 
-- **Qualification:** Biomedical Engineering Technician
+- **Qualification:** Biomedical Engineering Technologist
 - **Education:** Technical University of Mombasa
 - **Specialization:** Medical Equipment Maintenance & Healthcare Technology
 - **Vision:** Improve healthcare technology support and reduce medical equipment downtime across East Africa
