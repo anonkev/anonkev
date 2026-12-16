@@ -163,7 +163,7 @@ AMEK License
 ## 👨‍💼 Author
 
 **Kevin Njenga**
-- Biomedical Engineering Technician
+- Biomedical Engineering Technologist
 - Technical University of Mombasa
 - Kirinyaga County, Kenya
 
