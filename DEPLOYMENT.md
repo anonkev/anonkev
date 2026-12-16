@@ -158,7 +158,7 @@ Add Google Analytics by adding this to `<head>`:
 
 ## 📝 License
 
-MIT License - Feel free to use and modify
+AMEK License
 
 ## 👨‍💼 Author
 
