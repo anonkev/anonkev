@@ -1,4 +1,4 @@
-# 👋 Kevin Njenga | Biomedical Engineer & Developer
+# 👋 Kevin.N.W | Biomedical Engineer & Developer
 
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![Location](https://img.shields.io/badge/Location-Kirinyaga%20County%2C%20Kenya-blue)
