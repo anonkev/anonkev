@@ -9,7 +9,7 @@
 
 ## 🏥 About Me
 
-I'm a **Biomedical Engineering Technologist** and full-stack developer passionate about bridging healthcare technology and software solutions. With expertise from the **Technical University of Mombasa**,currently at Sagana Subcounty Hospital. I specialize in medical equipment support, maintenance, and creating digital platforms that improve healthcare delivery across Kenya.
+I'm a **Biomedical Engineer** and full-stack developer passionate about bridging healthcare technology and software solutions. With expertise from the **Technical University of Mombasa**,currently at Sagana Subcounty Hospital. I specialize in medical equipment support, maintenance, and creating digital platforms that improve healthcare delivery across Kenya.
 
 ### Professional Focus
 - 🔧 **Medical Equipment Maintenance & Repair** (Preventive & Corrective)
