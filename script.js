@@ -95,4 +95,4 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-console.log('Kevin Njenga Biomedical Engineering Services - Website Loaded Successfully');
+console.log('Kmedtechs Biomedical Engineering Services - Website Loaded Successfully');
