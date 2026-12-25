@@ -88,7 +88,7 @@ I'm a **Biomedical Engineer** and full-stack developer passionate about bridging
 
 ## 🌐 Featured Project
 
-### [Kevin Njenga Biomedical Engineering Services](https://kevinnjengabiomedical.com)
+### [Kmedtechs Biomedical Engineering Services](https://kmedtechs2026biomedical.com)
 
 A modern, fully-featured biomedical engineering platform serving healthcare institutions across Kenya.
 
@@ -130,7 +130,7 @@ A modern, fully-featured biomedical engineering platform serving healthcare inst
 
 I'm always open to collaboration, partnerships, and discussing innovative healthcare technology solutions.
 
-📧 **Email:** [kevinnjengaw@gmail.com](mailto:kevinnjengaw@gmail.com)
+📧 **Email:** [kmedtechs2026@gmail.com](mailto:kmedtechs2026@gmail.com)
 
 📱 **Phone:** +254 731 712 727
 
@@ -142,7 +142,7 @@ I'm always open to collaboration, partnerships, and discussing innovative health
 
 ## 🎓 Background
 
-- **Qualification:** Biomedical Engineering Technologist
+- **Qualification:** Biomedical Engineering 
 - **Education:** Technical University of Mombasa
 - **Specialization:** Medical Equipment Maintenance & Healthcare Technology
 - **Vision:** Improve healthcare technology support and reduce medical equipment downtime across East Africa
