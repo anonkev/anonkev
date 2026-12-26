@@ -29,7 +29,7 @@ if (contactForm) {
 
         // WhatsApp integration
         const whatsappMessage = `Hello, I would like to book a service.\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nService Request: ${message}`;
-        const whatsappLink = `https://wa.me/254731712727?text=${encodeURIComponent(whatsappMessage)}`;
+        const whatsappLink = `https://wa.me/254113260160?text=${encodeURIComponent(whatsappMessage)}`;
 
         // Show confirmation and open WhatsApp
         alert('Thank you! Your request will be sent to WhatsApp.');
