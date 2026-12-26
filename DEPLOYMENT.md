@@ -1,4 +1,4 @@
-# Kevin Njenga Biomedical Engineering Services Website
+# Kmedtechs Biomedical Engineering Services Website
 
 A professional, responsive website for biomedical engineering services in Kenya.
 
@@ -88,9 +88,9 @@ Edit the CSS variables in `styles.css`:
 
 ### Contact Information
 Update in `index.html`:
-- Phone: +254 731 712 727
-- Email: kevinnjengaw@gmail.com
-- WhatsApp: https://wa.me/254731712727
+- Phone: +254 113 260 160
+- Email: kmedtechs2026@gmail.com
+- WhatsApp: https://wa.me/254113260160
 
 ### Services & Equipment
 Edit the service cards and equipment lists in `index.html`
@@ -162,9 +162,9 @@ AMEK License
 
 ## 👨‍💼 Author
 
-**Kevin Njenga**
+**Kmedtechs**
 - Biomedical Engineering Technologist
-- Technical University of Mombasa
+- Technical University of Mombasa,Kimbimbi Subcounty Hospital,Sagana Subcounty Hospital
 - Kirinyaga County, Kenya
 
 ---
