@@ -134,7 +134,7 @@ I'm always open to collaboration, partnerships, and discussing innovative health
 
 📱 **Phone:** +254 731 712 727
 
-💬 **WhatsApp:** [Message me](https://wa.me/254731712727)
+💬 **WhatsApp:** [Message me](https://wa.me/254113260160)
 
 📍 **Location:** Kirinyaga County, Kenya
 
