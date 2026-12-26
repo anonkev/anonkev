@@ -132,7 +132,7 @@ I'm always open to collaboration, partnerships, and discussing innovative health
 
 📧 **Email:** [kmedtechs2026@gmail.com](mailto:kmedtechs2026@gmail.com)
 
-📱 **Phone:** +254 731 712 727
+📱 **Phone:** +254 113 260 160
 
 💬 **WhatsApp:** [Message me](https://wa.me/254113260160)
 
